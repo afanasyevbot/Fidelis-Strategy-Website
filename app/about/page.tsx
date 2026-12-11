@@ -49,7 +49,7 @@ export default function Page() {
             <figure className="about-portrait">
               <div className="about-portrait-frame">
                 <Image
-                  src="/matthew.jpg"
+                  src="/matthew-2026-12.jpg"
                   alt="Matthew Afanasiev, Founder, Fidelis Strategy"
                   width={900}
                   height={1200}
